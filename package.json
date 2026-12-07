@@ -30,7 +30,7 @@
     "husky": "^9.1.7",
     "lint-staged": "^17.6.3",
     "nock": "^15.0.7",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "rimraf": "^6.1.4",
     "ts-node": "^10.9.2",
     "typescript": "7",
